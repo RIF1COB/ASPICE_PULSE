@@ -1,0 +1,3 @@
+first_seen,resolved_date,re_opened_date,WI_Id,ISW_id,release_id,WI_Team,rule_name,severity,process_area,violation_message
+2026-02-18,2026-02-18,,RQONE04941974,RQONE04939007,RQONE03710838,FDEC.Eng,SYS 1 - Planned Date Deviation,High,SYS 1,Planned date of stakeholder workitem passed (12 days overdue) and the workitem is not closed
+2026-02-18,2026-02-18,,RQONE04941974,RQONE04939007,RQONE03710838,FDEC.Eng,SYS 1 - Stakeholder Review Date Deviation,High,SYS 1,Planned date of stakeholder review workitem passed (12 days overdue) and the workitem is not closed

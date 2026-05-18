@@ -1,0 +1,63 @@
+At C:\pulse share folder\sdom\install.ps1:158 char:7
++ @echo off
++       ~~~
+Unexpected token 'off' in expression or statement.
+At C:\pulse share folder\sdom\install.ps1:165 char:20
++ ... t-Content -Path "$AppRoot\start.bat" -Value $startBat -Encoding ASCII
++                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Unexpected token '$AppRoot\start.bat" -Value $startBat -Encoding ASCII
+Write-OK "Created:' in expression or statement.
+At C:\pulse share folder\sdom\install.ps1:165 char:28
++ ... t-Content -Path "$AppRoot\start.bat" -Value $startBat -Encoding ASCII
++                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Unexpected token '\start.bat" -Value $startBat -Encoding ASCII
+Write-OK "Created:' in expression or statement.
+At C:\pulse share folder\sdom\install.ps1:169 char:7
++ @echo off
++       ~~~
+Unexpected token 'off' in expression or statement.
+At C:\pulse share folder\sdom\install.ps1:171 char:4
++ for /f "tokens=5" %%a in ('netstat -aon ^| findstr ":$Port " ^| finds ...
++    ~
+Missing opening '(' after keyword 'for'.
+At C:\pulse share folder\sdom\install.ps1:172 char:25
++     echo Killing PID %%a
++                         ~
+Missing closing ')' in expression.
+At C:\pulse share folder\sdom\install.ps1:131 char:8
++ } else {
++        ~
+Missing closing '}' in statement block or type definition.
+At C:\pulse share folder\sdom\install.ps1:174 char:1
++ )
++ ~
+Unexpected token ')' in expression or statement.
+At C:\pulse share folder\sdom\install.ps1:178 char:20
++ Set-Content -Path "$AppRoot\stop.bat" -Value $stopBat -Encoding ASCII
++                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Unexpected token '$AppRoot\stop.bat" -Value $stopBat -Encoding ASCII
+Write-OK "Created:' in expression or statement.
+At C:\pulse share folder\sdom\install.ps1:178 char:28
++ Set-Content -Path "$AppRoot\stop.bat" -Value $stopBat -Encoding ASCII
++                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Unexpected token '\stop.bat" -Value $stopBat -Encoding ASCII
+Write-OK "Created:' in expression or statement.
+Not all parse errors were reported.  Correct the reported errors and try again.
+    + CategoryInfo          : ParserError: (:) [], ParseException
+    + FullyQualifiedErrorId : UnexpectedToken
+
+
+
+ERROR: Could not find a version that satisfies the requirement Flask>=3.0.0 (from versions: none)
+ERROR: No matching distribution found for Flask>=3.0.0
+    [OK] Dependencies installed.
+
+
+python -m pip install --no-index --find-links=C:\aspicepulse_packages -r requirements.txt
+
+$env:HTTPS_PROXY = 'http://proxy.bosch.com:8080'
+.\install.ps1
+
+
+ERROR: Could not find a version that satisfies the requirement pandas>=2.2.0 (from versions: none)
+ERROR: No matching distribution found for pandas>=2.2.0

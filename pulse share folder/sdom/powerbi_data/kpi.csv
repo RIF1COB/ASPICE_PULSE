@@ -1,0 +1,11 @@
+team,open,new,resolved,overdue,total_items,total_checks,compliance_score
+FDEC.Base,28,28,0,0,45,180,84.4
+FDEC.Base.Cty,115,115,0,0,207,828,86.1
+FDEC.Base.Int,6,6,0,0,17,68,91.2
+FDEC.ComDia,27,27,0,0,46,184,85.3
+FDEC.Eng,69,69,2,0,201,804,91.4
+FDEC.OBD,14,14,0,0,14,56,75.0
+FDEC.Safety,2,2,0,0,20,80,97.5
+FDEC.Veh,26,26,0,0,29,116,77.6
+Unknown,34,34,0,0,28,112,69.6
+TOTAL,321,321,2,0,607,2428,86.8
